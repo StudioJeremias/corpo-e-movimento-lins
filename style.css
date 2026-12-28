@@ -76,3 +76,4 @@ h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.08;text-
 @media(max-width:860px){.oq__h{grid-template-columns:1fr}.oq__g{grid-template-columns:1fr 1fr}.oq__g li:nth-child(2){border-right:0}.oq__g li:nth-child(3){padding-left:0}.oq__g li:nth-child(n+3){border-top:1px solid #fff3}.oq .btn{width:100%}}
 @media(max-width:560px){.oq__g{grid-template-columns:1fr}.oq__g li,.oq__g li+li{padding:20px 0 16px;border-right:0}.oq__g li+li{border-top:1px solid #fff3}}
 @media(prefers-reduced-motion:reduce){.js .oq__g li{opacity:1!important;transform:none!important}}
+.js h2 .p1{padding-bottom:.22em;margin-bottom:-.22em}
